@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @font-face {
+    font-family: 'Satoshi';
+    src: url('/fonts/Satoshi-Variable.woff2') format('woff2');
+    font-weight: 300 900;
+    font-display: swap;
+    font-style: normal;
+  }
+
+  :root {
+    --background: 40 83% 97%; /* Off-white */
+    --foreground: 240 10% 3.9%; /* Dark Gray */
+
+    --primary: 158 25% 30%; /* Library Green */
+    --primary-foreground: 0 0% 100%; /* White */
+
+    --secondary: 240 4.8% 95.9%; /* Light Gray */
+    --secondary-foreground: 240 10% 3.9%; /* Dark Gray */
+
+    --accent: 240 4.8% 95.9%; /* Light Gray */
+    --accent-foreground: 240 10% 3.9%; /* Dark Gray */
+  }
+
+  body {
+    @apply bg-background text-foreground font-satoshi;
+  }
+}
+
+
